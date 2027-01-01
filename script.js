@@ -17,12 +17,12 @@ const photos = [
 /* ===== EDIT: FOTO SLIDESHOW HERO =====
    Pakai foto landscape (mendatar), lebar sekitar 2000 px */
 const heroImages = [
-  "assets/images/hero-1.jpg",
-  "assets/images/hero-2.jpg",
-  "assets/images/hero-3.jpg",
-  "assets/images/hero-4.jpg",
-  "assets/images/hero-5.jpg",
-  "assets/images/hero-6.jpg",
+  "assets/images/hero-1.jpg?v=2",
+  "assets/images/hero-2.jpg?v=2",
+  "assets/images/hero-3.jpg?v=2",
+  "assets/images/hero-4.jpg?v=2",
+  "assets/images/hero-5.jpg?v=2",
+  "assets/images/hero-6.jpg?v=2",
 ];
 const SLIDE_SECONDS = 6; // lama tiap foto tampil
 
